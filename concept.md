@@ -1,1 +1,2 @@
 # Concept
+Voor project Tech heb ik een matching app gemaakt om het beste (vakantie)land voor jou te vinden. De feature die ik uit heb gewerkt is een filter waarmee je op naam en twee filters kan zoeken naar een land. Wanneer je een land gevonden hebt kan je die via een formulier in je eigen lijst zetten. In je lijst vind je jouw opgeslagen landen en daar kan je ze ook uit verwijderen.
