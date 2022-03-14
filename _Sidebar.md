@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
+* [Job Stories](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/story)
 * [Requirements](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/requirements)
 * [Interface](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/interface)
 * [Design & Styling](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/design)
