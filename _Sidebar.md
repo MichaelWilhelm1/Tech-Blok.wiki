@@ -13,7 +13,7 @@
 * [Linters](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/linters)
 * [Deployment](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
+* [Templating engine](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/templating)
 * [Database structure](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/javascript)
