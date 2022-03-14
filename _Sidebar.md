@@ -16,7 +16,7 @@
 * [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
 * [Database structure](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
+* [JavaScript concepts](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/javascript)
 * [Component](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/component)
 
 ## Meta 
