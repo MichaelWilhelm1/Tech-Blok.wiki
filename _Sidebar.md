@@ -20,6 +20,6 @@
 * [Component](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
+* [Feedback](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/feedback)
 * [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
 * [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
