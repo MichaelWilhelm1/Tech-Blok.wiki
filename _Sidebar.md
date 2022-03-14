@@ -9,7 +9,7 @@
 * [Version Control](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/git)
 * [Text Editor](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/editor)
 * [Command Line](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
+* [Coding standards](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/standards)
 * [Linters](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/linters)
 * [Deployment](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/deployment)
 ## Server-side
