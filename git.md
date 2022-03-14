@@ -1,1 +1,2 @@
 # Version Control
+Door gebruik te maken van Github en Git heb ik mijn werk bijgehouden. Wanneer ik een stuk verder was met mijn code schrijven kon ik die code committen en daarna pushen naar Github. Ik heb ook een keer gehad dat ik de overzicht een beetje kwijt was en het mij beter leek om oude code terug te halen en daarvandaan weer te beginnen om mezelf op te frissen. Dit deed ik met git pull.
