@@ -1,0 +1,2 @@
+# Progressive Enhancement
+Mijn Progressive enchancement is de filter. Wanneer je JavaScript aan hebt staan kan je door middel van een filter door alle landen navigeren. Je hoeft niet door 250 landen heen te scrollen. Wanneer je JavaScript uit doet werkt het filter niet meer maar de API met landen wordt alsnog in de server gefetcht. Hierdoor kan je niet filteren en moet je dus 250 landen door scrollen die je makkelijker kunt zoeken door JavaScript aan te zetten en te filteren.
