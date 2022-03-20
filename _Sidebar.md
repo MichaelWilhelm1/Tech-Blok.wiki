@@ -1,5 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/concept)
+* [Prog Enhancement](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/Frontend-Development---progressive-enhancement)
 * [Job Stories](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/story)
 * [Requirements](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/requirements)
 * [Interface](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/interface)
