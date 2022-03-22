@@ -9,4 +9,6 @@ De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat publ
 
 De filter bovenin de pagina is alleen te gebruiken voor gebruikers die hun JavaScript aan hebben staan. Wanneer iemand dit om een of andere reden uit heeft gezet werkt de site voor de rest nog wel, je kan zoeken naar een land door te scrollen. Daarna zou je het land in jouw lijst kunnen zetten en weer verwijderen.
 <img width="1440" alt="Schermafbeelding 2022-03-22 om 16 22 33" src="https://user-images.githubusercontent.com/90198801/159517126-21db7565-1ad7-463f-a395-d645f29399ca.png">
+
+Probeer zelf javascript uit te zetten op de site: https://blok-tech-michael.herokuapp.com
 .
