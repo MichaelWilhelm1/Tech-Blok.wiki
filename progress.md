@@ -11,7 +11,10 @@ Ik laat per week zien wat mijn Progress is binnen dit vak.
 - We zijn begonnen met het aanmaken van een server met Express. Ook hebben we de server gerunt en bekeken hoe we daar verder mee aan de slag kunnen. 
 - Vervolgens ben ik begonnen aan mijn README, en zijn we onderzoek gaan doen naar verschillende licences. 
 # Week 3
-- 
+- Deze week ben ik begonnen met HTML en CSS voor mijn eigen applicatie, ik heb EJS geïnstalleerd en ben gaan oefenen met het maken van routes.
+- Ook ben ik een beetje gaan kijken hoe ik de API op mijn site kan tonen en hoe dat werkt. Dit heb ik met behulp van een klasgenoot en een tutorial gedaan. 
 # Week 4
+- Ik ben bezig met het maken van de filter, de informatie die ik nodig heb staat al op mijn site en nu ben ik dus bezig met het maken van het filter. 
+- Ik ben ondertussen ook MongoDB aan het installeren en een database aan het maken. Deze heb ik dezelfde week nog gekoppeld en ben ik een beetje gaan gebruiken.
 # Week 5
 # Week 6
