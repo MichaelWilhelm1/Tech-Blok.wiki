@@ -16,3 +16,8 @@ Voor het linken van de database heb ik meegedaan met de uitleg en live video's v
 https://restcountries.com/#filter-response
 https://www.w3schools.com/howto/howto_js_filter_lists.asp
 https://medium.com/@benjamin.flanders96/how-to-create-a-simple-javascript-filter-67e50b32ccb5
+
+## Student assistenten die mij geholpen hebben:
+- Stein Bergervoet
+- Sam Slotemaker
+- Victor Boucher
