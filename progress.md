@@ -8,7 +8,10 @@ Ik laat per week zien wat mijn Progress is binnen dit vak.
 - Vervolgens hebben we deze week oefeningen gedaan met JavaScript, NPM's en packages geïnstalleerd. 
 # Week 2
 - Deze week heb ik mijn concept een beetje aangepast nadat ik de API REST Countries gevonden had. Ik heb bedacht om een filter te maken waar ik de verschillende landen mee kon filteren, ook had ik toegevoegd aan mijn idee om landen in een eigen lijst te zetten.
+- We zijn begonnen met het aanmaken van een server met Express. Ook hebben we de server gerunt en bekeken hoe we daar verder mee aan de slag kunnen. 
+- Vervolgens ben ik begonnen aan mijn README, en zijn we onderzoek gaan doen naar verschillende licences. 
 # Week 3
+- 
 # Week 4
 # Week 5
 # Week 6
