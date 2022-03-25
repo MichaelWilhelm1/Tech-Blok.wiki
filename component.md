@@ -1,4 +1,8 @@
 # Component
+Je kan je code overzichtelijker maken door in allemaal stukjes te hakken. Dit heb ik gedaan met mijn head en header. Deze heb ik gemaakt en kan ik door EJS in elke EJS bestand doen op deze manier:
+<img width="281" alt="Schermafbeelding 2022-03-25 om 12 33 35" src="https://user-images.githubusercontent.com/90198801/160113483-9aad1f48-796e-491e-9185-55e0573b0851.png">
+
+## Progressive Enhancement 
 Een Progressive enhancement zorgt ervoor dat de ervaring van de gebruiker wordt verbeterd. Dit kan je doen door middel van het geven van feedback of door een functie makkelijker te maken. Wanneer je de JavaScript op een site uit doet zou de site nog steeds moeten werken en de content is nog steeds te zien, alleen wordt de functie minder makkelijk. De site zou nog steeds moeten werken.
 
 ## Progressive Enhancement
