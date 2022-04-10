@@ -13,6 +13,7 @@ Uiteindelijk waren bijna alle API's met goede gegevens voor vakantieverblijven b
 
 Zo is mijn applicatie er uit komen te zien in A1:
 <img width="1436" alt="Schermafbeelding 2022-03-14 om 19 55 07" src="https://user-images.githubusercontent.com/90198801/158241511-3d83647b-63e8-473f-94c4-5adc42dc6cf2.png">
+Ik had er voor gekozen om de landen te laten zien op basis van data die in de API beschikbaar was. De landen had ik in kaartjes gestopt en de filter bovenaan de pagina gezet. 
 
 ## Mapbox toegevoegd (A1-Herkansing)
 Tijdens de herkansing ben ik gaan kijken wat ik toe kon voegen aan de interface, mijn Progressive enhancement was namelijk nog niet af. Dus toen heb ik een kaart toegevoegd, omdat je als gebruiker wat meer wilt doen dan alleen maar scrollen en informatie zien. Je wilt wat interactiefs kunnen doen, vandaar een kaart waarop je zelf kan kijken.
