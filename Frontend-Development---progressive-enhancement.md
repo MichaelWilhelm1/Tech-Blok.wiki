@@ -20,4 +20,9 @@ Ook DLO is een voorbeeld van een site die zonder JavaScript niet werkt. De conte
 Mijn Progressive Enchancement is een filter in een kaart en bij alle landen. Wanneer JavaScript aan staat kan je filteren door een naam in de kaart te zoeken en het land te bekijken, dan krijg je bij het land dat je bekijkt het gepaste land met informatie te zien in de lijst. Wanneer je wilt filteren zonder op de kaart te kijken zijn er een aantal opties, je kan de naam zoeken, in een regio of een taal. Wanneer de iemand geen JavaScript aan heeft staan kan hij over gaan op een CSS filter, hierdoor heeft hij minder goede opties maar kan hij alsnog door de landen heen filteren. 
 
 ## Mijn API's
+Voor dit project heb ik meerdere API's bekeken, uiteindelijk heb ik zelf 2 web API's gebruikt om het project te maken. 
+
+### REST Countries API
 De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten.
+
+### Mapbox
