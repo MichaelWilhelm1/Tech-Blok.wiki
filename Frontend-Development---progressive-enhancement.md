@@ -12,6 +12,7 @@ Een goed voorbeeld van een site die gebruik maakt van JS en Progressive Enhancem
 Zonder javaScript werkt Netflix niet goed meer. Ten eerste worden de thumbnails niet meer vergroot, maar dat is niet alles. Het hele idee van Netflix werkt niet meer. Je kan niet meer door de verschillende categorieën van films of series scrollen en wanneer je alsnog een film kiest om af te spelen wordt deze film niet afgespeeld. Netflix is dus een goed voorbeeld voor een site die javaScript nodig heeft om te werken.
 
 ### DLO Brightspace
+Ook DLO is een voorbeeld van een site die zonder JavaScript niet werkt. De content wordt niet geladen en je blijft op een leeg scherm.
 <img width="754" alt="Schermafbeelding 2022-04-10 om 10 35 20" src="https://user-images.githubusercontent.com/90198801/162609893-06db1261-3f3d-4f53-af42-5e2be7357b1f.png">
 
 ## Mijn Progressive Enhancement
