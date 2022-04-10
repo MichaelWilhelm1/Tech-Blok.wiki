@@ -19,4 +19,5 @@ Ook DLO is een voorbeeld van een site die zonder JavaScript niet werkt. De conte
 ## Mijn Progressive Enhancement
 Mijn Progressive enchancement is de filter. Wanneer je JavaScript aan hebt staan kan je door middel van een filter door alle landen navigeren. Je hoeft niet door 250 landen heen te scrollen. Wanneer je JavaScript uit doet werkt het filter niet meer maar de API met landen wordt alsnog in de server gefetcht. Hierdoor kan je niet filteren en moet je dus 250 landen door scrollen die je makkelijker kunt zoeken door JavaScript aan te zetten en te filteren.
 
+## Mijn API's
 De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten.
