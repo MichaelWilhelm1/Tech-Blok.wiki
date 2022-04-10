@@ -3,6 +3,10 @@
 Mijn idee was eerst om te filteren op dingen als sterren, locatie, land, zon of winter, stedentrips etc. Zodat je een beeld zou krijgen van een perfect vakantieverblijf. 
 Zo zou het eruit komen te zien:
 <img width="796" alt="Schermafbeelding 2022-03-14 om 19 49 20" src="https://user-images.githubusercontent.com/90198801/158240973-097ebb68-eb65-4697-8eb9-76bf5e8e4365.png">
+- Eerst zou je inloggen
+- Daarna krijg je een formulier die je invult, hierdoor weet de app wat jij leuk vind en mooie landen om heen te gaan
+- Dan zou je de aanbevolen landen te zien krijgen
+- En je zou kunnen kiezen om andere landen te bekijken door te filteren
 
 ## API in kaartjes (A1)
 Uiteindelijk waren bijna alle API's met goede gegevens voor vakantieverblijven betaalde API's waar je ook zou betalen voor de optie om mensen echt te laten boeken. Dus heb ik een API gevonden waar 250 landen in staan met data als landnaam, populatie, taal, regio, sub-regio etc. Daarom heb ik gekozen om te filteren op basis van naam, taal en regio. 
