@@ -9,11 +9,23 @@ Een Progressive enhancement zorgt ervoor dat de ervaring van de gebruiker wordt 
 ## Progressive Enhancement
 Mijn Progressive enchancement is de filter. Wanneer je JavaScript aan hebt staan kan je door middel van een filter door alle landen navigeren. Je hoeft niet door 250 landen heen te scrollen. Wanneer je JavaScript uit doet werkt het filter niet meer maar de API met landen wordt alsnog in de server gefetcht. Hierdoor kan je niet filteren en moet je dus 250 landen door scrollen die je makkelijker kunt zoeken door JavaScript aan te zetten en te filteren.
 
-## API
-De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten
+## Mijn API's
+Voor dit project heb ik meerdere API's bekeken, uiteindelijk heb ik zelf 2 web API's gebruikt om het project te maken. 
 
-De filter bovenin de pagina is alleen te gebruiken voor gebruikers die hun JavaScript aan hebben staan. Wanneer iemand dit om een of andere reden uit heeft gezet werkt de site voor de rest nog wel, je kan zoeken naar een land door te scrollen. Daarna zou je het land in jouw lijst kunnen zetten en weer verwijderen.
-<img width="1440" alt="Schermafbeelding 2022-03-22 om 16 22 33" src="https://user-images.githubusercontent.com/90198801/159517126-21db7565-1ad7-463f-a395-d645f29399ca.png">
+### REST Countries API
+De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten. In de API staan 250 landen, elk land heeft zijn eigen informatie. De informatie over die landen zijn landnaam, vlag, regio, taal, populatie, currency, en nog veel meer andere gegevens. Ik heb voor deze API gekozen omdat ze zoveel informatie te bieden hebben. Oorspronkelijk was ik op zoek naar een API die informatie had over vakantiebestemmingen, alleen moest je voor al deze API's betalen. Vandaar dat ik een andere API heb gebruikt. 
+Ik heb voor elk kaartje met behulp van EJS de data kunnen halen uit de API, zoals je in de code hieronder kunt zien staan de gegenereerde data tussen <%= %>
+<img width="714" alt="Schermafbeelding 2022-04-10 om 11 32 23" src="https://user-images.githubusercontent.com/90198801/162611903-3fbe8c14-f975-4694-bf6d-963131784fdf.png">
+
+### Mapbox
+Mapbox is een API die je kan gebruiken om een kaart te maken zoals Google Maps, [Zie MapBox](https://www.mapbox.com).
+Wanneer je een account aan hebt gemaakt en de stappen hebt doorlopen krijg je allemaal voorbeelden te zien.
+<img width="1258" alt="Schermafbeelding 2022-04-10 om 11 38 41" src="https://user-images.githubusercontent.com/90198801/162612132-0630cce0-b7ae-4ebb-82e5-ad9dcab77170.png">
+
+In elk voorbeeld wordt uitgelegd wat het doet en hoe je het zelf kan implementeren in je project.
+<img width="660" alt="Schermafbeelding 2022-04-10 om 11 40 44" src="https://user-images.githubusercontent.com/90198801/162612204-39759ca2-4c05-4f85-9653-5a03a7303912.png">
+
+De reden dat ik voor MapBox gekozen hebt is ook door het makkelijke gebruik, er wordt per element die je kan toevoegen duidelijk uitgelegd hoe je het kan gebruiken en wat het doet. Ook krijg je eerst een voorbeeld te zien hoe het er op jouw pagina uit komt te zien. Je zou ook zelf afbeeldingen of een style toe kunnen voegen aan jouw kaart door gebruik te maken van een programma die je voor MapBox kan installeren.
 
 Probeer zelf javascript uit te zetten op de site: https://blok-tech-michael.herokuapp.com
 .
