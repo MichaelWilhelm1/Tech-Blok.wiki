@@ -8,3 +8,5 @@ Een aantal sites waar ik naar gekeken heb:
 - [Vakantieveilingen](https://www.vakantieveilingen.nl)
 - [TUI](https://www.tui.nl/vakantie/?gclid=Cj0KCQjwgMqSBhDCARIsAIIVN1WYuUMcr6n_pi7Wu6b3LDTohI_O8ppyodjAPXeZQxrX8xllmcOBmjsaAo8IEALw_wcB&gclsrc=aw.ds)
 - [Prijsvrij](https://www.prijsvrij.nl)
+
+Op elke site zag ik wel een filter voorbij komen, hierdoor had ik het idee dat het belangrijk is om te kunnen filteren wanneer je op zoek bent naar een land. Vandaar is mijn feature een filter.
