@@ -17,6 +17,7 @@
 * [Templating engine](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/templating)
 * [Database structure](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/database)
 ## Client-side
+* [Prog Enhancement](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/Frontend-Development---progressive-enhancement)
 * [JavaScript concepts](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/javascript)
 * [Component](https://github.com/MichaelWilhelm1/Tech-Blok/wiki/component)
 
