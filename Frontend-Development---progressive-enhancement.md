@@ -23,6 +23,8 @@ Mijn Progressive Enchancement is een filter in een kaart en bij alle landen. Wan
 Voor dit project heb ik meerdere API's bekeken, uiteindelijk heb ik zelf 2 web API's gebruikt om het project te maken. 
 
 ### REST Countries API
-De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten.
+De API die ik gebruikt heb is een Web API, de API die ik gebruikt heb staat public, hierdoor kan iedereen de API gebruiken. De API is REST country API. Ik heb de API gebruikt door de de data te fetchen in de server side. Dit heb ik gedaan zodat niet alle data van de 250 landen weg gaat wanneer ik JavaScript uit zou zetten. In de API staan 250 landen, elk land heeft zijn eigen informatie. De informatie over die landen zijn landnaam, vlag, regio, taal, populatie, currency, en nog veel meer andere gegevens. Ik heb voor deze API gekozen omdat ze zoveel informatie te bieden hebben. Oorspronkelijk was ik op zoek naar een API die informatie had over vakantiebestemmingen, alleen moest je voor al deze API's betalen. Vandaar dat ik een andere API heb gebruikt. 
+Ik heb voor elk kaartje met behulp van EJS de data kunnen halen uit de API, zoals je in de code hieronder kunt zien staan de gegenereerde data tussen <%= %>
+<img width="714" alt="Schermafbeelding 2022-04-10 om 11 32 23" src="https://user-images.githubusercontent.com/90198801/162611903-3fbe8c14-f975-4694-bf6d-963131784fdf.png">
 
 ### Mapbox
