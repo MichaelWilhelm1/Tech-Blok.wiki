@@ -28,3 +28,10 @@ Ik heb voor elk kaartje met behulp van EJS de data kunnen halen uit de API, zoal
 <img width="714" alt="Schermafbeelding 2022-04-10 om 11 32 23" src="https://user-images.githubusercontent.com/90198801/162611903-3fbe8c14-f975-4694-bf6d-963131784fdf.png">
 
 ### Mapbox
+Mapbox is een API die je kan gebruiken om een kaart te maken zoals Google Maps, [Zie MapBox](https://www.mapbox.com).
+Wanneer je een account aan hebt gemaakt en de stappen hebt doorlopen krijg je allemaal voorbeelden te zien.
+<img width="1258" alt="Schermafbeelding 2022-04-10 om 11 38 41" src="https://user-images.githubusercontent.com/90198801/162612132-0630cce0-b7ae-4ebb-82e5-ad9dcab77170.png">
+
+In elk voorbeeld wordt uitgelegd wat het doet en hoe je het zelf kan implementeren in je project.
+<img width="660" alt="Schermafbeelding 2022-04-10 om 11 40 44" src="https://user-images.githubusercontent.com/90198801/162612204-39759ca2-4c05-4f85-9653-5a03a7303912.png">
+ 
