@@ -14,8 +14,8 @@ Het is belangrijk dat de volgende packages in je package.json onder de devDepend
 `Gulp-uglify - NPM install --save-dev gulp-uglify`: om js te uglifyen.
 
 Met gulp kan je in een gulpfile.js bestand je eigen code schrijven. Ik heb voor gulp gekozen omdat de site goede informatie bied en er veel tutorials op het internet over zijn die mij makkelijk op weg konden helpen.
-In de gulpfile.js heb ik op de volgende manier de code geschreven om de css te minifyen en vervolgens te bundelen. Dit gaat op dezelfde manier met de javascript bestanden. De gebundelde bestanden geven wij aan in layout.ejs waardoor we niet in elk bestand apart de css of javascript file moeten linken.
+In de gulpfile.js heb ik op de volgende manier de code geschreven om de css te minifyen en vervolgens te bundelen. Ik heb in het head.ejs bestand de bundle.css bestand gelinkt zodat ik dat niet in elk document hoef te doen. 
 
-<img width="359" alt="Schermafbeelding 2022-04-02 om 14 43 30" src="https://user-images.githubusercontent.com/90198801/161383882-29501459-84e7-4349-b4f1-2fb15dc7baa8.png">
+<img width="377" alt="Schermafbeelding 2022-04-10 om 14 37 57" src="https://user-images.githubusercontent.com/90198801/162618507-3216803a-6095-4c6b-8294-4d31c56d3380.png">
 
-Wanneer je in een css of js bestand aan het werk ben kan je de CSS automatisch bij laten werken in het gebundelde bestand door in de terminal: gulp automatisch neer te zetten. Voor JS zet je gulp automatischJs neer.
+Je kan in de terminal `gulp bundleCss` typen om handmatig het css bestand te maken. Maar je kan ook in de terminal `gulp automatisch` neerzetten zodat je niet handmatig je CSS bestanden hoeft te minifyen en bundlen wanneer je eraan werkt.
