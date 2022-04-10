@@ -34,4 +34,5 @@ Wanneer je een account aan hebt gemaakt en de stappen hebt doorlopen krijg je al
 
 In elk voorbeeld wordt uitgelegd wat het doet en hoe je het zelf kan implementeren in je project.
 <img width="660" alt="Schermafbeelding 2022-04-10 om 11 40 44" src="https://user-images.githubusercontent.com/90198801/162612204-39759ca2-4c05-4f85-9653-5a03a7303912.png">
- 
+
+De reden dat ik voor MapBox gekozen hebt is ook door het makkelijke gebruik, er wordt per element die je kan toevoegen duidelijk uitgelegd hoe je het kan gebruiken en wat het doet. Ook krijg je eerst een voorbeeld te zien hoe het er op jouw pagina uit komt te zien. Je zou ook zelf afbeeldingen of een style toe kunnen voegen aan jouw kaart door gebruik te maken van een programma die je voor MapBox kan installeren.
